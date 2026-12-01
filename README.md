@@ -15,3 +15,5 @@ La charte graphique est dans `charte.md`, et les maquettes dans le dossier `maqu
 ## Réalisé avec
 
 HTML et CSS, sans bibliothèque ni framework, et une mise en ligne avec GitHub Pages.
+
+Réalisé par l'equipe numéro 3
