@@ -49,7 +49,39 @@ body{
   color: #3e5069;
 }
 /* CARTE */
+.la-carte {
+  text-align: center;
+  line-height: 1.5;
+}
 
+h1,
+h2,
+h3 {
+  font-family: Impact, sans-serif;
+}
+
+p {
+  font-family: Arial, sans-serif;
+}
+
+.week-plates {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.wpp-size {
+  width: 300px;
+}
+
+.week-plate {
+  /* background-color: red; */
+  height: 500px;
+  width: 340px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
 
 /* BRUNCH */
 
