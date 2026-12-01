@@ -89,5 +89,4 @@ Listez les composants de votre site, avec le nom de leur classe et de leurs vari
 | ------------------------- | -------------- | -------------------- |
 | Bouton                    | `.bouton`      | `.bouton-secondaire` |
 | Carte                     | `.carte`       | `.carte-seccondaire` |
-| Bandeau "projet étudiant" | `.bandeau`     |                      |
-|                           |                |                      |
+| Bandeau "projet étudiant" | `.banniere`    |                      |
